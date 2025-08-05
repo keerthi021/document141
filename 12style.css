@@ -1,0 +1,241 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #F5F5FA;
+  color: #2E2E3A;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #6B7AA1;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* About Section */
+.about {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+  background-color: #D6CDEA;
+  align-items: center;
+}
+
+.about-img {
+  flex: 1 1 200px;
+  text-align: center;
+}
+
+.about-img img {
+  width: 160px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.about-text {
+  flex: 2 1 300px;
+  padding: 20px;
+}
+
+.about-text h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.about-text p {
+  margin-bottom: 10px;
+}
+
+/* Skills */
+.skills {
+  padding: 40px 20px;
+  background-color: #F5F5FA;
+  text-align: center;
+}
+
+.skills h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.skill-icons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.skill-icons div {
+  text-align: center;
+}
+
+.skill-icons img {
+  width: 60px;
+  height: 60px;
+}
+
+/* Projects */
+.projects {
+  padding: 40px 20px;
+  background-color: #D6CDEA;
+  text-align: center;
+}
+
+.projects h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.project-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #6B7AA1;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.project-link:hover {
+  background-color: #2E2E3A;
+}
+
+
+#contact {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #fdf6f9;
+}
+
+#contact h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.contact-icons a {
+  font-size: 2.5rem;
+  transition: transform 0.3s;
+}
+
+/* Original colors */
+.contact-icons a[href*="google"] i {
+  .gmail-icon i {
+  color: #D44638 !important;
+}
+}
+.contact-icons a[href*="wa.me"] i {
+  color: #25D366; /* WhatsApp green */
+}
+.contact-icons a[href*="linkedin"] i {
+  color: #0A66C2; /* LinkedIn blue */
+}
+.contact-icons a[href*="github"] i {
+  color: #000000; /* GitHub black */
+}
+
+.contact-icons a:hover {
+  transform: scale(1.2);
+}
+* Contact */
+.contact {
+  padding: 40px 20px;
+  background-color: #F5F5FA;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.contact-icons a {
+  margin: 0 15px;
+}
+
+.contact-icons img {
+  width: 40px;
+  height: 40px;
+  transition: transform 0.3s ease;
+}
+
+.contact-icons img:hover {
+  transform: scale(1.1);
+}
+
+
+
+@media (max-width: 600px) {
+  .logo {
+    font-size: 1.8rem;
+    text-align: center;
+    width: 100%;
+  }
+
+ 
+}
+/* Footer */
+footer {
+  background-color: #6B7AA1;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-img img {
+    width: 160px;
+    height: 190px;
+    margin-bottom: 20px;
+  }
+
+  .skill-icons {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+.gmail-icon i {
+  color: #D44638 !important; /* Gmail red */
+}
